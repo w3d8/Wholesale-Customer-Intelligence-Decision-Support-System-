@@ -2,6 +2,11 @@
 
 A data-driven Decision Support System (DSS) designed to analyze wholesale customer purchasing behavior, prioritize high-value customers, and support data-driven sales decisions using a Greedy Heuristic Algorithm.
 
+## 👀 View it
+- **Just read it:** open [`Wholesale_Customer_Intelligence_DSS_Final.ipynb`](Wholesale_Customer_Intelligence_DSS_Final.ipynb). The code and its results show right on the page.
+- **Run it in your browser (no install):** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/w3d8/Wholesale-Customer-Intelligence-Decision-Support-System-/blob/main/Wholesale_Customer_Intelligence_DSS_Final.ipynb) then choose **Runtime → Run all**. The dataset loads automatically.
+
+
 ## Project Overview
 This project analyzes the Wholesale Customers dataset to identify and prioritize high-value customers based on their historical annual spending across six product categories.
 
