@@ -57,10 +57,9 @@ wholesale-customer-intelligence-dss/
 ```
 
 ## How to Run
-- 1.Clone or download this repository.
-- 2.Make sure the dataset is placed inside the data/ folder.
-- 3.Open the Jupyter Notebook.
-- 4.Run the notebook cells sequentially to execute the analysis and customer prioritization model.
+1. Click **Code → Download ZIP** on this page and extract it.
+2. Open `Wholesale_Customer_Intelligence_DSS_Final.ipynb` in Jupyter Notebook or VS Code.
+3. Run the cells in order. The dataset loads from the `data/` folder, or from this repository if the folder is missing.
 
 ## Expected Outcome
 The system generates a ranked list of high-value customers and supports sales prioritization by identifying customers with the highest combined historical spending under different visit-capacity constraints.
